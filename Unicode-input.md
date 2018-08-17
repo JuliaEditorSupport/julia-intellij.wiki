@@ -14,7 +14,13 @@ Pressing `\` anywhere in editor will make a popup window for unicode input.
 ## press <kbd>tab</kbd>
 ![press tab](https://user-images.githubusercontent.com/20026798/44272353-2758ca00-a26f-11e8-9784-0ea7adf177ab.png)
 
-# Exceptional Circumstances
+# Escape Chars overrided by `\`
+
+## to Input escape chars like `\n` and `\t`
+an example for `\n`
+- Press `\` to make popup window
+- Press `n`
+- Press <kbd>ENTER</kbd>
 
 ## To input `\'` or `\"`:
 
@@ -22,7 +28,6 @@ an example for `\'`
 - Press `\` to make popup window
 - Press `'` but it'll become `''` by IDE's auto-completion
 - Just press <kbd>ENTER</kbd>
-- The same to `\"`.
 
 ## Other case `'` and `"` will become `\'` and `\"`
 e.g 
