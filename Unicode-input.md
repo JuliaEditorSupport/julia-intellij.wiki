@@ -1,0 +1,1 @@
+Pressing `\` anywhere in editor will make a popup window for unicode input.
