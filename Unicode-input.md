@@ -3,7 +3,7 @@ Pressing `\` anywhere in editor will make a popup window for unicode input.
 # Press backslash
 ![press backslash](https://user-images.githubusercontent.com/20026798/44271894-eb713500-a26d-11e8-9a92-723ecbd2c628.png)
 
-# Input LaTeX symbol
+# Input LaTeX symbol such as `euler`
 ![press backslash](https://user-images.githubusercontent.com/20026798/44271903-f0ce7f80-a26d-11e8-974d-93021e1b440a.png)
 
 # Press <kbd>tab</kbd> or Press <kbd>ENTER</kbd>
