@@ -16,3 +16,14 @@ Pressing `\` anywhere in editor will make a popup window for unicode input.
 
 # Exceptional Circumstances
 
+## To input `\'` or `\"`:
+
+an example for `\'`
+- Press `\` to make popup window
+- Press `'` but it'll become `''` by IDE's auto-completion
+- Just press <kbd>ENTER</kbd>
+- The same to `\"`.
+
+## Other case `'` and `"` will become `\'` and `\"`
+e.g 
+`'a'` => `\'a\'`
